@@ -1,0 +1,155 @@
+{
+  "detectors": {
+    "agent_framework": {
+      "category": "agent",
+      "pattern_sha256": "f25e6effd6246f4245947e72511e9c90530cd938b433accd6cad29a8fe3d5ed9",
+      "severity": "info"
+    },
+    "anthropic_api_key": {
+      "category": "secret",
+      "pattern_sha256": "c1b63dab246f44c7bb2c80d62bd2a18fe39c7f99da34855928117c41bb5eae48",
+      "severity": "high"
+    },
+    "aws_access_key_id": {
+      "category": "secret",
+      "pattern_sha256": "5eaa5f681cd7b4c1b7e9c592456791cf1164856e2df545a3d921bb2d04192fb7",
+      "severity": "high"
+    },
+    "aws_secret_access_key": {
+      "category": "secret",
+      "pattern_sha256": "77e3298d6c99a5e79b0be35527acd679bb99cdb76b0a8d49ec52174d24bbfdfd",
+      "severity": "high"
+    },
+    "aws_session_key_id": {
+      "category": "secret",
+      "pattern_sha256": "5e9035fe60d715d0e23636430180f96bd96342d378a5d3c9e64a5312c070ef29",
+      "severity": "high"
+    },
+    "bearer_token": {
+      "category": "secret",
+      "pattern_sha256": "a147baa1b927a92d6e4a6e9845509de9a5633f6bb09daac580205271bac39ef2",
+      "severity": "high"
+    },
+    "chat_role_json": {
+      "category": "prompt",
+      "pattern_sha256": "f21e5709f6c8ef62b3359d8a92c11ce492456c197ecb7e67f077c8d687d9f62f",
+      "severity": "medium"
+    },
+    "chat_template_marker": {
+      "category": "prompt",
+      "pattern_sha256": "1d0c1622241ba9e91bd1b20fd3ee56cea03d1a85fc40ca444af3d0c8321c3779",
+      "severity": "medium"
+    },
+    "conversation_turn": {
+      "category": "agent",
+      "pattern_sha256": "e22076e87b2cb0e0eb6ba26059b53a95126a81c866e68e11e83a3c1b6a4b36a8",
+      "severity": "info"
+    },
+    "gcp_service_account": {
+      "category": "secret",
+      "pattern_sha256": "3d5c3bfe4da3c1371edbb67e716e7f1f8f3283c367316c59eb0ab09b0cb1f936",
+      "severity": "high"
+    },
+    "gguf_magic": {
+      "category": "model",
+      "pattern_sha256": "6cc1b29c6b3db67e6a12b716a472f7b868c3d394e6d4ac1ba75eefa158659384",
+      "severity": "info"
+    },
+    "gguf_metadata": {
+      "category": "model",
+      "pattern_sha256": "3a3b034201e78c0141952dad47b6c9764cf0bc1ebfa8e2a3069450c7c093faf9",
+      "severity": "info"
+    },
+    "github_token": {
+      "category": "secret",
+      "pattern_sha256": "01d96f0b474b8f93848f7af6f8ba5f19c2d07e82e07411265ccb3fe468043a6d",
+      "severity": "high"
+    },
+    "google_api_key": {
+      "category": "secret",
+      "pattern_sha256": "d1175148e4c7278e5be84b8f74d7f98adaf49fd5f79dbea20399c7d999a396ba",
+      "severity": "high"
+    },
+    "huggingface_token": {
+      "category": "secret",
+      "pattern_sha256": "f406c16ac360d952bc6b17193f7831a88cf0e1ce90b6be3c38ddfe61037376f9",
+      "severity": "high"
+    },
+    "jsonrpc_envelope": {
+      "category": "mcp",
+      "pattern_sha256": "66842f774b491102d7cda41c1cc3969bceede034891c6d1904b90686bc210acb",
+      "severity": "info"
+    },
+    "jwt": {
+      "category": "secret",
+      "pattern_sha256": "f7da9cf23e07a6222b2dddb80c76d939f4a6402d28a2a3741b8f6e9adbe6d917",
+      "severity": "high"
+    },
+    "llm_env_key": {
+      "category": "secret",
+      "pattern_sha256": "9f8f5617ea497e340a04ecd5fffff48269b7528d8d903f5195762de0e42286ba",
+      "severity": "high"
+    },
+    "local_runtime": {
+      "category": "model",
+      "pattern_sha256": "dd30ab6121f61b7ce12ade67bea8c095871caea1cf18b11a41ab33b085b4460f",
+      "severity": "info"
+    },
+    "mcp_method": {
+      "category": "mcp",
+      "pattern_sha256": "21ca1aaf0484c13c87e60e081ad620261e701541ec6cc5851c516df996c531e8",
+      "severity": "medium"
+    },
+    "mcp_tool_name": {
+      "category": "mcp",
+      "pattern_sha256": "55dc1d5a1b4d413781a4eda106b3c46dd71435debb0e4c3ccac28ed3309e1e0c",
+      "severity": "info"
+    },
+    "model_name": {
+      "category": "model",
+      "pattern_sha256": "91e23ac585582486bca1daaf1031c299a975f889fb69d255b52ab711685caa25",
+      "severity": "info"
+    },
+    "openai_api_key": {
+      "category": "secret",
+      "pattern_sha256": "2615c7cfaee1ed3521ac0a17de86c881fc56d3855c5e7643e319eb0bf9620bb0",
+      "severity": "high"
+    },
+    "private_key_header": {
+      "category": "secret",
+      "pattern_sha256": "b78311080de53c3e285a6d141cded24e97e66baea87642b5c6f6435d38c0da55",
+      "severity": "info"
+    },
+    "private_key_pem": {
+      "category": "secret",
+      "pattern_sha256": "88921ea9c1d7d8d3548a2edc5cc0f67dbbd4838a54c10343ad85637fbf2e43b9",
+      "severity": "high"
+    },
+    "provider_endpoint": {
+      "category": "model",
+      "pattern_sha256": "3106a21185586b78a54aa5e8754bc074305a92326dce31194151d869a8b0f546",
+      "severity": "info"
+    },
+    "react_trace": {
+      "category": "agent",
+      "pattern_sha256": "9ed1470038beb66eea2f188908d7e3d3921599be70f20c59b8842a271176624e",
+      "severity": "medium"
+    },
+    "slack_token": {
+      "category": "secret",
+      "pattern_sha256": "294e6f683945b461c3db8d37f29bc07cb36f48f663abaa322d2fef07e876eb94",
+      "severity": "high"
+    },
+    "system_prompt_opener": {
+      "category": "prompt",
+      "pattern_sha256": "54fd4c50a4c9d4efa34ac870cfec1af541e202e9f9c4200cbbc0455f986751a2",
+      "severity": "info"
+    },
+    "url_password": {
+      "category": "secret",
+      "pattern_sha256": "bb9ad517221570fe07f0b91718cb07adb0ffafe87365c86c4787439f99c4d684",
+      "severity": "high"
+    }
+  },
+  "fingerprint": "8cfdfb5e89f50f07"
+}
